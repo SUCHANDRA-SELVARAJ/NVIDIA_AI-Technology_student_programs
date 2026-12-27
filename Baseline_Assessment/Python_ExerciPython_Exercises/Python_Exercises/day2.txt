@@ -1,0 +1,13 @@
+NVIDIA AI / Technology Student Programs
+
+Python Exercises
+
+Topics Practised:
+1. Python variables
+2. Data types
+3. Input and output
+4. Conditional statements
+5. Basic programming exercises
+
+Learning Outcome:
+Improved basic Python programming skills.
