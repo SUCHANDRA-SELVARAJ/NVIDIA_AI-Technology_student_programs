@@ -1,0 +1,5 @@
+Day 1 - Baseline Assessment
+
+Program: NVIDIA AI / Technology Student Programs
+
+This file contains my baseline assessment results.
